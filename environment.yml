@@ -1,0 +1,18 @@
+name: gen_medmnist
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - --index-url https://download.pytorch.org/whl/cu128
+      - torch
+      - torchvision
+      - torchaudio
+      - medmnist
+      - fire
+      - pandas
+      - scikit-learn
+      - scikit-image
+      - tqdm
