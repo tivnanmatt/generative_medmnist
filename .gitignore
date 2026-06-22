@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Generated training runs / outputs / checkpoints
+training-runs/
+outputs/
+checkpoints/
+*.log
+
+# Vendored external repo (cloned separately)
+edm/
+
+# Large binaries / artifacts
+*.pkl
+*.pt
+*.pth
+*.bin
+*.dat
+*.npy
+*.npz
+*.png
+*.gif
+*.jpg
+*.jpeg
+*.mp4
+*.zip
+*.tar.gz
